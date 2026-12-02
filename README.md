@@ -94,7 +94,7 @@ print_loop:
 <img width="350" height="223" alt="image" src="https://github.com/user-attachments/assets/c91c5141-6b73-4fc9-9630-c7d3c909c22f" />
 
 
-### Task 2.2: Array Initialization and Summation (`src/task2_array.asm`)
+### Task 2.2: Array Initialisation and Summation (`src/task2_array.asm`)
 **Implementation Details:**
 This program reserves a 100-element integer array (`array resd 100`) in `.bss` and processes it across two 100-iteration loops controlled by `ecx`. First, `init_loop` populates the array with values `1` through `100` using `edi` as a write pointer (`add edi, 4`). Next, `sum_loop` iterates through the array using `esi` as a read pointer, accumulating the total (`5050`) in `eax` and backing it up in `ebx` before printing `outmsg` and the result.
 
