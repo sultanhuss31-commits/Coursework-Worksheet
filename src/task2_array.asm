@@ -12,7 +12,7 @@ asm_main:
     enter 0,0
     pusha
 
-    ; Initialize array with numbers 1 to 100
+    ; Initialise array with numbers 1 to 100
     mov ecx, 100
     mov edi, array
     mov eax, 1
